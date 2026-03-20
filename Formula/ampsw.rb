@@ -1,25 +1,25 @@
 class Ampsw < Formula
   desc "Switch Amp accounts locally"
   homepage "https://github.com/Wecle/ampsw"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Wecle/ampsw/releases/download/v0.1.0/ampsw-darwin-arm64.tar.gz"
-      sha256 "5371115edf6862e363677bdd12531152bb1a28c1309443bcbab237436002c956"
+      url "https://github.com/Wecle/ampsw/releases/download/v0.2.0/ampsw-darwin-arm64.tar.gz"
+      sha256 "c63f8a35e462d22b5b0e161fbea9723a613dfb15c7f16bc6b79dd054fac48a2b"
     else
-      url "https://github.com/Wecle/ampsw/releases/download/v0.1.0/ampsw-darwin-x64.tar.gz"
-      sha256 "b8e6d2df132555149dab2f050d36138d17e25acf4ad518572e18464557d81ec7"
+      url "https://github.com/Wecle/ampsw/releases/download/v0.2.0/ampsw-darwin-x64.tar.gz"
+      sha256 "c8dc2ae9841ccbf081cb60c9f2155918600e640e4551108cf373c739d73eeca5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Wecle/ampsw/releases/download/v0.1.0/ampsw-linux-arm64.tar.gz"
-      sha256 "e4fe12c675712234f0c300a777ec891394b1533bcc6bd72e26f6764dd15e83ec"
+      url "https://github.com/Wecle/ampsw/releases/download/v0.2.0/ampsw-linux-arm64.tar.gz"
+      sha256 "08d860c1244f88c4b7c1f29470c3693a516185fa57eff7de2e966c1bd3430c8a"
     else
-      url "https://github.com/Wecle/ampsw/releases/download/v0.1.0/ampsw-linux-x64.tar.gz"
-      sha256 "9a9b0a42cc9c6f31a31b5938d307474d2f122e48f38a68cf327ac8136eb2e630"
+      url "https://github.com/Wecle/ampsw/releases/download/v0.2.0/ampsw-linux-x64.tar.gz"
+      sha256 "957848f47c3635d34e7a79412015cc4b4faee45a89ae87feec344122d7fb49e2"
     end
   end
 
